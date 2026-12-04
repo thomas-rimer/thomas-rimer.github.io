@@ -8,6 +8,8 @@ rank: 1
 
 | Big Projects    |  |
 | -------- | ------- |
+| Designing, building, and characterizing a digital inline holographic microscope | August '26 - December '27 |
+| Developing a production-line, high resolution, air-based leak detector for qualifying flight valves (Varda) | Summer '26 |
 | Extendable Camera Arm for Filming Rocket Parachute Deployment at Altitude | August '25 - present |
 | [EUV/VUV Plasma Source Characterization for Silicon Wafer Inspection (KLA)](/projects/kla/kla.html) | Summer '25 |
 | [Rocket Parachute Guidance System "BLiMS"](/projects/blims/blims.html) | Mar '24 - Jun '25 |
